@@ -1,0 +1,8 @@
+# Connect IQ build output
+bin/
+*.debug.xml
+out/
+
+# Keep the Garmin signing key private. Use the same key for future releases.
+developer_key.der
+*.pem
